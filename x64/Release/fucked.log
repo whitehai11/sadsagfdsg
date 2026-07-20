@@ -1,0 +1,454 @@
+[19:04:47] Successfully locked vgm.exe exclusively. Execution blocked.
+[19:04:51] preparing vgc 
+[19:04:51] stopping vgc
+[19:04:52] restarting vgc
+[19:04:54] vanguard basariyla domaltildi
+[19:04:54] channel ready -- waiting for valorant
+[19:05:56] valorant found -- vgc successful
+[19:05:56] Created simulated Vanguard mutex.
+[19:05:56] Failed to create simulated Vanguard shared memory.
+[19:06:15] valorant connected to pipe (2026 PRO)
+[19:06:15] token captured (waiting for key 5)
+[19:06:25] Sent Handshake (Opcode: 1001, Size: 36)
+[19:09:06] manuel gateway baslatiliyor (key 5) [FORCED]
+[19:09:07] forwarding token to gateway
+[19:09:07] gateway payload cached (will reuse for keepalive)
+[19:09:08] session cached to file (jwt + timestamp)
+[19:09:08] auto keepalive scheduled: 475 sec countdown
+[19:17:08] auto keepalive sent successfully
+[19:17:08] auto keepalive scheduled: 476 sec countdown
+[19:21:11] valorant closed pipe
+[19:21:24] valorant closed, resetting pipe...
+[19:21:24] Resetting pipe session information...
+[19:21:26] preparing vgc 
+[19:21:26] stopping vgc
+[19:21:27] restarting vgc
+[19:21:29] vanguard basariyla domaltildi
+[19:21:29] channel ready -- waiting for valorant
+[19:21:29] valorant found -- vgc successful
+[19:21:29] valorant connected to pipe (2026 PRO)
+[19:21:29] Failed to create simulated Vanguard shared memory.
+[19:21:29] valorant closed pipe
+[19:21:50] valorant connected to pipe (2026 PRO)
+[19:22:01] Sent Handshake (Opcode: 1001, Size: 36)
+[19:22:44] manuel gateway: ram'de gecerli/kayitli token bulunamadi
+[19:23:01] manuel gateway: ram'de gecerli/kayitli token bulunamadi
+[19:23:11] manuel gateway: ram'de gecerli/kayitli token bulunamadi
+[19:23:28] valorant closed pipe
+[19:23:30] valorant closed, resetting pipe...
+[19:23:30] Resetting pipe session information...
+[19:23:31] preparing vgc 
+[19:23:31] stopping vgc
+[19:23:32] restarting vgc
+[19:23:34] vanguard basariyla domaltildi
+[19:23:34] channel ready -- waiting for valorant
+[19:23:57] Successfully locked vgm.exe exclusively. Execution blocked.
+[19:24:01] preparing vgc 
+[19:24:01] stopping vgc
+[19:24:02] restarting vgc
+[19:24:03] vanguard basariyla domaltildi
+[19:24:03] channel ready -- waiting for valorant
+[19:24:19] valorant found -- vgc successful
+[19:24:19] Created simulated Vanguard mutex.
+[19:24:19] Failed to create simulated Vanguard shared memory.
+[19:24:34] valorant connected to pipe (2026 PRO)
+[19:24:34] token captured (waiting for key 5)
+[19:24:44] Sent Handshake (Opcode: 1001, Size: 36)
+[19:25:19] manuel gateway baslatiliyor (key 5) [FORCED]
+[19:25:19] forwarding token to gateway
+[19:25:20] gateway payload cached (will reuse for keepalive)
+[19:25:20] session cached to file (jwt + timestamp)
+[19:25:20] auto keepalive scheduled: 476 sec countdown
+[19:27:43] valorant closed pipe
+[19:27:48] valorant closed, resetting pipe...
+[19:27:48] Resetting pipe session information...
+[19:27:50] preparing vgc 
+[19:27:50] stopping vgc
+[19:27:50] restarting vgc
+[19:27:52] vanguard basariyla domaltildi
+[19:27:52] channel ready -- waiting for valorant
+[19:31:41] Warning: Failed to lock vgm.exe exclusively. Error code: 32
+[19:31:44] preparing vgc 
+[19:31:44] stopping vgc
+[19:31:45] restarting vgc
+[19:31:47] vanguard basariyla domaltildi
+[19:31:47] channel ready -- waiting for valorant
+[19:33:19] valorant found -- vgc successful
+[19:33:19] Failed to create simulated Vanguard shared memory.
+[19:33:19] valorant found -- vgc successful
+[19:33:19] Created simulated Vanguard mutex.
+[19:33:19] Failed to create simulated Vanguard shared memory.
+[19:33:21] auto keepalive sent successfully
+[19:33:21] auto keepalive scheduled: 475 sec countdown
+[19:34:30] Successfully locked vgm.exe exclusively. Execution blocked.
+[19:34:34] preparing vgc 
+[19:34:34] stopping vgc
+[19:34:34] restarting vgc
+[19:34:36] vanguard basariyla domaltildi
+[19:34:36] channel ready -- waiting for valorant
+[19:34:46] valorant found -- vgc successful
+[19:34:46] Created simulated Vanguard mutex.
+[19:34:46] Failed to create simulated Vanguard shared memory.
+[19:35:00] valorant connected to pipe (2026 PRO)
+[19:35:00] token captured (waiting for key 5)
+[19:35:00] Sent Handshake (Opcode: 1001, Size: 36)
+[19:42:51] manuel gateway baslatiliyor (key 5) [FORCED]
+[19:42:51] forwarding token to gateway
+[19:42:52] gateway payload cached (will reuse for keepalive)
+[19:42:53] session cached to file (jwt + timestamp)
+[19:42:53] auto keepalive scheduled: 475 sec countdown
+[19:43:52] valorant closed pipe
+[19:43:52] valorant closed, resetting pipe...
+[19:43:52] Resetting pipe session information...
+[19:43:54] preparing vgc 
+[19:43:54] stopping vgc
+[19:44:11] Successfully locked vgm.exe exclusively. Execution blocked.
+[19:44:14] preparing vgc 
+[19:44:14] stopping vgc
+[19:44:15] restarting vgc
+[19:44:16] vanguard basariyla domaltildi
+[19:44:16] channel ready -- waiting for valorant
+[19:44:47] valorant found -- vgc successful
+[19:44:47] Created simulated Vanguard mutex.
+[19:44:47] Failed to create simulated Vanguard shared memory.
+[19:45:01] valorant connected to pipe (2026 PRO)
+[19:45:02] token captured (waiting for key 5)
+[19:45:12] Sent Handshake (Opcode: 1001, Size: 36)
+[19:45:33] manuel gateway baslatiliyor (key 5) [FORCED]
+[19:45:33] forwarding token to gateway
+[19:45:33] gateway payload cached (will reuse for keepalive)
+[19:45:34] session cached to file (jwt + timestamp)
+[19:45:34] auto keepalive scheduled: 475 sec countdown
+[19:51:01] valorant closed pipe
+[19:51:06] valorant closed, resetting pipe...
+[19:51:06] Resetting pipe session information...
+[19:51:16] Successfully locked vgm.exe exclusively. Execution blocked.
+[19:51:19] preparing vgc 
+[19:51:19] stopping vgc
+[19:51:20] restarting vgc
+[19:51:22] vanguard basariyla domaltildi
+[19:51:22] channel ready -- waiting for valorant
+[19:51:36] valorant found -- vgc successful
+[19:51:36] Created simulated Vanguard mutex.
+[19:51:36] Failed to create simulated Vanguard shared memory.
+[19:51:55] valorant connected to pipe (2026 PRO)
+[19:51:55] token captured (waiting for key 5)
+[19:52:05] Sent Handshake (Opcode: 1001, Size: 36)
+[19:52:29] manuel gateway baslatiliyor (key 5) [FORCED]
+[19:52:29] forwarding token to gateway
+[19:52:30] gateway payload cached (will reuse for keepalive)
+[19:52:30] session cached to file (jwt + timestamp)
+[19:52:30] auto keepalive scheduled: 475 sec countdown
+[19:57:06] valorant closed pipe
+[19:57:11] valorant closed, resetting pipe...
+[19:57:11] Resetting pipe session information...
+[19:57:12] preparing vgc 
+[19:57:12] stopping vgc
+[19:57:13] restarting vgc
+[19:57:15] vanguard basariyla domaltildi
+[19:57:15] channel ready -- waiting for valorant
+[07:47:30] Successfully locked vgm.exe exclusively. Execution blocked.
+[07:47:33] preparing vgc 
+[07:47:33] stopping vgc
+[07:47:34] restarting vgc
+[07:47:44] vanguard basariyla domaltildi
+[07:47:44] channel ready -- waiting for valorant
+[07:49:45] valorant found -- vgc successful
+[07:49:45] Created simulated Vanguard mutex.
+[07:49:45] Failed to create simulated Vanguard shared memory.
+[07:50:05] valorant connected to pipe (2026 PRO)
+[07:50:05] token captured (waiting for key 5)
+[07:50:15] Sent Handshake (Opcode: 1001, Size: 36)
+[08:17:28] manuel gateway baslatiliyor (key 5) [FORCED]
+[08:17:28] forwarding token to gateway
+[08:17:29] gateway payload cached (will reuse for keepalive)
+[08:17:29] session cached to file (jwt + timestamp)
+[08:17:29] auto keepalive scheduled: 475 sec countdown
+[08:25:29] auto keepalive sent successfully
+[08:25:29] auto keepalive scheduled: 476 sec countdown
+[08:33:29] auto keepalive sent successfully
+[08:33:29] auto keepalive scheduled: 475 sec countdown
+[08:34:09] valorant closed pipe
+[09:26:30] Successfully locked vgm.exe exclusively. Execution blocked.
+[09:26:34] preparing vgc 
+[09:26:34] stopping vgc
+[09:26:34] restarting vgc
+[09:26:36] channel ready -- waiting for valorant
+[09:30:12] Successfully locked vgm.exe exclusively. Execution blocked.
+[09:30:15] preparing vgc 
+[09:30:15] stopping vgc
+[09:30:15] restarting vgc
+[09:30:17] vanguard basariyla domaltildi
+[09:30:17] channel ready -- waiting for valorant
+[10:08:54] vgm.exe locked
+[10:08:54] preparing vgc
+[10:09:05] channel ready -- waiting for valorant
+[10:14:13] vgm.exe locked
+[10:14:13] preparing vgc
+[10:16:00] vgm.exe locked
+[10:16:00] preparing vgc
+[10:16:03] channel ready -- waiting for valorant
+[10:17:29] valorant found
+[10:17:29] mutex created
+[10:21:05] Successfully locked vgm.exe exclusively. Execution blocked.
+[10:25:21] Successfully locked vgm.exe exclusively. Execution blocked.
+[10:26:17] preparing vgc 
+[10:26:17] stopping vgc
+[10:26:18] restarting vgc
+[10:26:20] channel ready -- waiting for valorant
+[10:31:25] Successfully locked vgm.exe exclusively. Execution blocked.
+[10:31:30] preparing vgc 
+[10:31:30] stopping vgc
+[10:31:31] restarting vgc
+[10:31:33] vanguard basariyla domaltildi
+[10:31:33] channel ready -- waiting for valorant
+[10:32:33] valorant found -- vgc successful
+[10:32:33] Created simulated Vanguard mutex.
+[10:32:33] Failed to create simulated Vanguard shared memory.
+[10:32:48] valorant connected to pipe (2026 PRO)
+[10:32:48] token captured (waiting for key 5)
+[10:32:58] Sent Handshake (Opcode: 1001, Size: 36)
+[10:39:11] Successfully locked vgm.exe exclusively. Execution blocked.
+[10:39:16] preparing vgc 
+[10:39:16] stopping vgc
+[10:39:17] restarting vgc
+[10:39:19] channel ready -- waiting for valorant
+[10:40:31] valorant found -- vgc successful
+[10:40:31] Created simulated Vanguard mutex.
+[10:40:31] Failed to create simulated Vanguard shared memory.
+[10:42:01] Successfully locked vgm.exe exclusively. Execution blocked.
+[10:42:06] preparing vgc 
+[10:42:06] stopping vgc
+[10:42:06] restarting vgc
+[10:42:08] vanguard basariyla domaltildi
+[10:42:08] channel ready -- waiting for valorant
+[10:42:22] valorant found -- vgc successful
+[10:42:22] Created simulated Vanguard mutex.
+[10:42:22] Failed to create simulated Vanguard shared memory.
+[10:42:36] valorant connected to pipe (2026 PRO)
+[10:42:36] token captured (waiting for key 5)
+[10:42:46] Sent Handshake (Opcode: 1001, Size: 36)
+[10:46:50] manuel gateway baslatiliyor (key 5) [FORCED]
+[10:46:50] forwarding token to gateway
+[10:46:51] gateway payload cached (will reuse for keepalive)
+[10:46:51] session cached to file (jwt + timestamp)
+[10:46:51] auto keepalive scheduled: 475 sec countdown
+[10:49:10] Successfully locked vgm.exe exclusively. Execution blocked.
+[10:49:13] preparing vgc 
+[10:49:13] stopping vgc
+[10:49:13] restarting vgc
+[10:49:15] vanguard basariyla domaltildi
+[10:49:15] channel ready -- waiting for valorant
+[10:49:28] valorant found -- vgc successful
+[10:49:28] Created simulated Vanguard mutex.
+[10:49:28] Failed to create simulated Vanguard shared memory.
+[10:49:43] valorant connected to pipe (2026 PRO)
+[10:49:43] token captured (waiting for key 5)
+[10:49:53] Sent Handshake (Opcode: 1001, Size: 36)
+[10:51:08] manuel gateway baslatiliyor (key 5) [FORCED]
+[10:51:08] forwarding token to gateway
+[10:51:08] gateway payload cached (will reuse for keepalive)
+[10:51:09] session cached to file (jwt + timestamp)
+[10:51:09] auto keepalive scheduled: 476 sec countdown
+[10:57:54] valorant closed pipe
+[10:57:57] valorant closed, resetting pipe...
+[10:57:57] Resetting pipe session information...
+[10:57:59] preparing vgc 
+[10:57:59] stopping vgc
+[10:57:59] restarting vgc
+[10:58:02] vanguard basariyla domaltildi
+[10:58:02] channel ready -- waiting for valorant
+[10:58:06] valorant found -- vgc successful
+[10:58:06] Failed to create simulated Vanguard shared memory.
+[10:58:57] valorant closed, resetting pipe...
+[10:58:57] Resetting pipe session information...
+[10:58:58] preparing vgc 
+[10:58:58] stopping vgc
+[10:58:59] restarting vgc
+[10:59:00] vanguard basariyla domaltildi
+[10:59:00] channel ready -- waiting for valorant
+[11:40:41] Successfully locked vgm.exe exclusively. Execution blocked.
+[11:40:45] preparing vgc 
+[11:40:45] stopping vgc
+[11:40:45] restarting vgc
+[11:40:47] vanguard basariyla domaltildi
+[11:40:47] channel ready -- waiting for valorant
+[11:41:53] Successfully locked vgm.exe exclusively. Execution blocked.
+[11:41:56] preparing vgc 
+[11:41:56] stopping vgc
+[11:41:57] restarting vgc
+[11:41:59] vanguard basariyla domaltildi
+[11:41:59] channel ready -- waiting for valorant
+[15:34:41] Successfully locked vgm.exe exclusively. Execution blocked.
+[15:34:45] preparing vgc 
+[15:34:45] stopping vgc
+[15:34:45] restarting vgc
+[15:34:47] vanguard basariyla domaltildi
+[15:34:47] channel ready -- waiting for valorant
+[15:34:55] valorant found -- vgc successful
+[15:34:55] Created simulated Vanguard mutex.
+[15:34:55] Failed to create simulated Vanguard shared memory.
+[15:35:10] valorant connected to pipe (2026 PRO)
+[15:35:10] token captured (waiting for key 5)
+[15:35:20] Sent Handshake (Opcode: 1001, Size: 36)
+[15:36:55] manuel gateway baslatiliyor (key 5) [FORCED]
+[15:36:55] forwarding token to gateway
+[15:36:56] gateway payload cached (will reuse for keepalive)
+[15:36:56] session cached to file (jwt + timestamp)
+[15:36:56] auto keepalive scheduled: 476 sec countdown
+[15:44:57] auto keepalive sent successfully
+[15:44:57] auto keepalive scheduled: 476 sec countdown
+[15:51:11] valorant closed pipe
+[15:51:16] valorant closed, resetting pipe...
+[15:51:16] Resetting pipe session information...
+[15:51:17] preparing vgc 
+[15:51:17] stopping vgc
+[15:51:18] restarting vgc
+[15:51:19] vanguard basariyla domaltildi
+[15:51:19] channel ready -- waiting for valorant
+[15:51:34] valorant found -- vgc successful
+[15:51:34] Failed to create simulated Vanguard shared memory.
+[15:51:53] valorant connected to pipe (2026 PRO)
+[15:52:03] Sent Handshake (Opcode: 1001, Size: 36)
+[15:52:58] auto keepalive sent successfully
+[15:52:58] auto keepalive scheduled: 475 sec countdown
+[15:53:00] valorant closed pipe
+[15:53:05] valorant closed, resetting pipe...
+[15:53:05] Resetting pipe session information...
+[15:53:06] preparing vgc 
+[15:53:06] stopping vgc
+[15:53:07] restarting vgc
+[15:53:09] vanguard basariyla domaltildi
+[15:53:09] channel ready -- waiting for valorant
+[15:53:25] Successfully locked vgm.exe exclusively. Execution blocked.
+[15:53:29] preparing vgc 
+[15:53:29] stopping vgc
+[15:53:29] restarting vgc
+[15:53:31] vanguard basariyla domaltildi
+[15:53:31] channel ready -- waiting for valorant
+[15:53:48] valorant found -- vgc successful
+[15:53:48] Created simulated Vanguard mutex.
+[15:53:48] Failed to create simulated Vanguard shared memory.
+[15:54:03] valorant connected to pipe (2026 PRO)
+[15:54:03] token captured (waiting for key 5)
+[15:54:13] Sent Handshake (Opcode: 1001, Size: 36)
+[15:55:09] manuel gateway baslatiliyor (key 5) [FORCED]
+[15:55:09] forwarding token to gateway
+[15:55:22] gateway payload cached (will reuse for keepalive)
+[15:55:23] session cached to file (jwt + timestamp)
+[15:55:23] auto keepalive scheduled: 476 sec countdown
+[15:56:26] valorant closed pipe
+[15:56:31] valorant closed, resetting pipe...
+[15:56:31] Resetting pipe session information...
+[15:56:32] preparing vgc 
+[15:56:32] stopping vgc
+[15:56:33] restarting vgc
+[15:56:34] vanguard basariyla domaltildi
+[15:56:34] channel ready -- waiting for valorant
+[15:57:32] valorant found -- vgc successful
+[15:57:32] Failed to create simulated Vanguard shared memory.
+[15:58:44] Successfully locked vgm.exe exclusively. Execution blocked.
+[15:58:48] preparing vgc 
+[15:58:48] stopping vgc
+[15:58:48] restarting vgc
+[15:58:50] vanguard basariyla domaltildi
+[15:58:50] channel ready -- waiting for valorant
+[15:59:14] valorant found -- vgc successful
+[15:59:14] Created simulated Vanguard mutex.
+[15:59:14] Failed to create simulated Vanguard shared memory.
+[15:59:29] valorant connected to pipe (2026 PRO)
+[15:59:29] token captured (waiting for key 5)
+[15:59:39] Sent Handshake (Opcode: 1001, Size: 36)
+[16:00:35] manuel gateway baslatiliyor (key 5) [FORCED]
+[16:00:35] forwarding token to gateway
+[16:00:36] gateway payload cached (will reuse for keepalive)
+[16:00:36] session cached to file (jwt + timestamp)
+[16:00:36] auto keepalive scheduled: 475 sec countdown
+[16:08:17] valorant closed pipe
+[16:08:21] valorant closed, resetting pipe...
+[16:08:21] Resetting pipe session information...
+[16:08:22] preparing vgc 
+[16:08:22] stopping vgc
+[16:08:23] restarting vgc
+[16:08:25] vanguard basariyla domaltildi
+[16:08:25] channel ready -- waiting for valorant
+[16:08:35] auto keepalive sent successfully
+[16:08:35] auto keepalive scheduled: 476 sec countdown
+[16:08:48] Successfully locked vgm.exe exclusively. Execution blocked.
+[16:08:51] preparing vgc 
+[16:08:51] stopping vgc
+[16:08:52] restarting vgc
+[16:08:54] vanguard basariyla domaltildi
+[16:08:54] channel ready -- waiting for valorant
+[16:09:04] valorant found -- vgc successful
+[16:09:04] Created simulated Vanguard mutex.
+[16:09:04] Failed to create simulated Vanguard shared memory.
+[16:09:23] valorant connected to pipe (2026 PRO)
+[16:09:23] token captured (waiting for key 5)
+[16:09:33] Sent Handshake (Opcode: 1001, Size: 36)
+[16:11:17] manuel gateway baslatiliyor (key 5) [FORCED]
+[16:11:17] forwarding token to gateway
+[16:11:18] gateway payload cached (will reuse for keepalive)
+[16:11:18] session cached to file (jwt + timestamp)
+[16:11:18] auto keepalive scheduled: 476 sec countdown
+[16:16:35] valorant closed pipe
+[16:16:41] valorant closed, resetting pipe...
+[16:16:41] Resetting pipe session information...
+[16:16:43] preparing vgc 
+[16:16:43] stopping vgc
+[16:16:43] restarting vgc
+[16:16:45] vanguard basariyla domaltildi
+[16:16:45] channel ready -- waiting for valorant
+[16:19:25] Successfully locked vgm.exe exclusively. Execution blocked.
+[16:19:29] preparing vgc 
+[16:19:29] stopping vgc
+[16:19:29] restarting vgc
+[16:19:31] vanguard basariyla domaltildi
+[16:19:31] channel ready -- waiting for valorant
+[16:34:22] valorant found -- vgc successful
+[16:34:22] Created simulated Vanguard mutex.
+[16:34:22] Failed to create simulated Vanguard shared memory.
+[16:34:38] valorant connected to pipe (2026 PRO)
+[16:34:39] token captured (waiting for key 5)
+[16:34:49] Sent Handshake (Opcode: 1001, Size: 36)
+[16:36:00] manuel gateway baslatiliyor (key 5) [FORCED]
+[16:36:00] forwarding token to gateway
+[16:36:00] gateway payload cached (will reuse for keepalive)
+[16:36:01] session cached to file (jwt + timestamp)
+[16:36:01] auto keepalive scheduled: 475 sec countdown
+[16:44:01] auto keepalive sent successfully
+[16:44:01] auto keepalive scheduled: 476 sec countdown
+[16:49:42] valorant closed pipe
+[16:49:48] valorant closed, resetting pipe...
+[16:49:48] Resetting pipe session information...
+[16:49:50] preparing vgc 
+[16:49:50] stopping vgc
+[16:49:50] restarting vgc
+[16:49:52] vanguard basariyla domaltildi
+[16:49:52] channel ready -- waiting for valorant
+[16:50:37] Successfully locked vgm.exe exclusively. Execution blocked.
+[16:50:40] preparing vgc 
+[16:50:40] stopping vgc
+[16:50:41] restarting vgc
+[16:50:42] vanguard basariyla domaltildi
+[16:50:42] channel ready -- waiting for valorant
+[16:50:57] valorant found -- vgc successful
+[16:50:57] Created simulated Vanguard mutex.
+[16:50:57] Failed to create simulated Vanguard shared memory.
+[16:51:12] valorant connected to pipe (2026 PRO)
+[16:51:12] token captured (waiting for key 5)
+[16:51:22] Sent Handshake (Opcode: 1001, Size: 36)
+[16:54:19] valorant closed pipe
+[16:54:24] valorant closed, resetting pipe...
+[16:54:24] Resetting pipe session information...
+[16:54:26] preparing vgc 
+[16:54:26] stopping vgc
+[16:54:26] restarting vgc
+[16:54:28] vanguard basariyla domaltildi
+[16:54:28] channel ready -- waiting for valorant
+[18:50:51] Warning: Failed to lock vgm.exe exclusively. Error code: 32
+[18:50:54] preparing vgc 
+[18:50:54] stopping vgc
+[18:50:55] restarting vgc
+[18:50:57] vanguard basariyla domaltildi
+[18:50:57] channel ready -- waiting for valorant
